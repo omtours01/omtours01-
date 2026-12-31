@@ -1,0 +1,25 @@
+{
+  "name": "om-tours-and-travels",
+  "version": "2.0.0",
+  "description": "OM Tours & Travels — premium buses, Tempo Travellers and cars in Sambhajinagar",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node db/seed.js",
+    "test": "node --check server.js && node --check db/database.js && node --check db/seed.js && node --check js/app.js && node --check js/components/adminDashboard.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "tour-travel",
+    "vehicle-rental",
+    "bus-rental",
+    "chhatrapati-sambhajinagar"
+  ],
+  "author": "OM Tours & Travels",
+  "license": "ISC"
+}
