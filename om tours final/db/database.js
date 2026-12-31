@@ -4,7 +4,7 @@ import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 import { seedData, hashPassword } from './seed.js';
 
-const __filename = fileURLToPath(import.meta.url);
+const __filename = import.meta.url ? fileURLToPath(import.meta.url) : path.join(process.cwd(), 'db', 'database.js');
 const __dirname = path.dirname(__filename);
 const projectRoot = path.dirname(__dirname);
 
